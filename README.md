@@ -21,7 +21,7 @@ A machine learning project that predicts customer churn for a telecom company us
 
 ## Requirements
 
-```
+```bash
 pip install -r requirements.txt
 ```
 
@@ -41,6 +41,17 @@ python churn_prediction.py
 - **Plots**: 12 interactive matplotlib/seaborn visualizations
 - **Saved Models**: `churn_model.pkl` (best model) and `churn_model_tuned.pkl` (tuned Random Forest)
 
+## Documentation
+
+| Document | Description |
+|---|---|
+| [Project Report](docs/PROJECT_REPORT.md) | Full analysis report with methodology, findings, and business insights |
+| [Data Dictionary](docs/DATA_DICTIONARY.md) | Detailed description of all 21 dataset columns |
+| [Contributing](CONTRIBUTING.md) | How to contribute to this project |
+| [Changelog](CHANGELOG.md) | Version history and release notes |
+| [Code of Conduct](CODE_OF_CONDUCT.md) | Community guidelines |
+| [License](LICENSE) | MIT License |
+
 ## Tech Stack
 
 - Python 3.x
@@ -48,3 +59,11 @@ python churn_prediction.py
 - scikit-learn
 - matplotlib, seaborn
 - joblib
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+## Author
+
+**Pradeep Karra** — [GitHub](https://github.com/Pradeepkarra1)
